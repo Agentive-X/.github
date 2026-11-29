@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Product support, demos, and early access
+  - name: Product support
+    url: https://saadmaz.com/contact
+    about: Contact AgentiveX. Do not submit sensitive information in the initial message.
+  - name: Demos and early access
     url: https://www.agentivex.online/#waitlist
-    about: Contact AgentiveX through the website. Do not submit sensitive information in the form.
+    about: Request a demo or join the early-access waitlist.
   - name: Security vulnerability reporting
     url: https://github.com/Agentive-X/.github/security/advisories/new
     about: Report security issues privately. Do not use public issues for vulnerability details.

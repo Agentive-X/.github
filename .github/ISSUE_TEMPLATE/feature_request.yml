@@ -1,0 +1,32 @@
+name: Feature request
+description: Suggest an improvement for a public AgentiveX repository.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Confirm that this repository accepts public feature requests.
+        Do not include confidential product plans, customer data, credentials, or personal information.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What user need or problem would this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach
+      description: Describe the outcome you would like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: List any alternative approaches you have considered.
+    validations:
+      required: false

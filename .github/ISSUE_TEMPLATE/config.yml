@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Product support, demos, and early access
+    url: https://www.agentivex.online/#waitlist
+    about: Contact AgentiveX through the website. Do not submit sensitive information in the form.
+  - name: Security vulnerability reporting
+    url: https://github.com/Agentive-X/.github/security/advisories/new
+    about: Report security issues privately. Do not use public issues for vulnerability details.

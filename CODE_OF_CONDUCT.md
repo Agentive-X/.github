@@ -22,4 +22,4 @@ This Code applies in AgentiveX community spaces and when someone is representing
 
 ## Reporting
 
-To report a concern privately, use the [AgentiveX website](https://www.agentivex.online/#waitlist) and request a confidential follow-up. Do not include sensitive details in the public form; share them only after a private channel has been established. Reports will be reviewed by project maintainers.
+To report a concern, use the [contact page](https://saadmaz.com/contact) or email [hello@saadmaz.com](mailto:hello@saadmaz.com) and request a private follow-up. Do not include sensitive details in the initial message; share them only after a private channel has been established. Reports will be reviewed by project maintainers.

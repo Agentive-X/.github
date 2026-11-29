@@ -17,7 +17,7 @@ Your next hire isn't human. AgentiveX brings specialist AI employees together to
         <p><strong>Medical Agent</strong></p>
         <p>Drafts clinical notes, chart summaries, patient replies, and referral letters in your templates, with every draft reviewed by a clinician.</p>
         <p><code>Clinical notes</code> <code>Patient messages</code> <code>Clinician-approved</code></p>
-        <p><a href="https://www.agentivex.online/agents/docgpt">Meet DocGPT</a></p>
+        <p><a href="https://www.agentivex.online/agents/docgpt">Meet DocGPT</a> | <a href="https://github.com/Agentive-X/DocGPT">GitHub repository</a></p>
       </td>
       <td width="50%" valign="top">
         <p align="center"><img src="https://www.agentivex.online/agent-logos/echo.png" alt="Echo logo" width="72"></p>
@@ -25,7 +25,7 @@ Your next hire isn't human. AgentiveX brings specialist AI employees together to
         <p><strong>Marketing Agent</strong></p>
         <p>Learns your brand once and produces campaigns, content, and copy in your voice across every channel.</p>
         <p><code>Learns your voice</code> <code>Every channel</code> <code>One brief</code></p>
-        <p><a href="https://www.agentivex.online/agents/echo">Meet Echo</a></p>
+        <p><a href="https://www.agentivex.online/agents/echo">Meet Echo</a> | <a href="https://github.com/Agentive-X/Echo">GitHub repository</a></p>
       </td>
     </tr>
     <tr>
@@ -35,7 +35,7 @@ Your next hire isn't human. AgentiveX brings specialist AI employees together to
         <p><strong>Sales Agent</strong></p>
         <p>Responds to inbound leads, researches accounts, writes relevant outreach, and books qualified meetings.</p>
         <p><code>Fast inbound response</code> <code>Account research</code> <code>Qualified meetings</code></p>
-        <p><a href="https://www.agentivex.online/agents/scout">Meet Scout</a></p>
+        <p><a href="https://www.agentivex.online/agents/scout">Meet Scout</a> | <a href="https://github.com/Agentive-X/Scout">GitHub repository</a></p>
       </td>
       <td width="50%" valign="top">
         <p align="center"><img src="https://www.agentivex.online/agent-logos/taxis.png" alt="Taxis logo" width="72"></p>
@@ -71,7 +71,7 @@ Your next hire isn't human. AgentiveX brings specialist AI employees together to
         <p><strong>Research Agent</strong></p>
         <p>Cross-checks market, competitor, and academic research and turns it into clear, sourced briefs.</p>
         <p><code>Sources cited</code> <code>Competitor tracking</code> <code>Executive briefs</code></p>
-        <p><a href="https://www.agentivex.online/agents/nova">Meet Nova</a></p>
+        <p><a href="https://www.agentivex.online/agents/nova">Meet Nova</a> | <a href="https://github.com/Agentive-X/Nova">GitHub repository</a></p>
       </td>
       <td width="50%" valign="top">
         <p align="center"><img src="https://www.agentivex.online/agent-logos/forge.png" alt="Forge logo" width="72"></p>
@@ -79,7 +79,7 @@ Your next hire isn't human. AgentiveX brings specialist AI employees together to
         <p><strong>Development Agent</strong></p>
         <p>Fixes bugs, ships features from tickets, writes tests, and opens reviewable pull requests that follow repository conventions.</p>
         <p><code>Reviewable pull requests</code> <code>Tests included</code> <code>Your conventions</code></p>
-        <p><a href="https://www.agentivex.online/agents/forge">Meet Forge</a></p>
+        <p><a href="https://www.agentivex.online/agents/forge">Meet Forge</a> | <a href="https://github.com/Agentive-X/Forge">GitHub repository</a></p>
       </td>
     </tr>
     <tr>
@@ -89,7 +89,7 @@ Your next hire isn't human. AgentiveX brings specialist AI employees together to
         <p><strong>Analytics Agent</strong></p>
         <p>Answers data questions, builds dashboards, and explains metric changes while showing the query used.</p>
         <p><code>Plain-English questions</code> <code>Query shown</code> <code>Anomaly alerts</code></p>
-        <p><a href="https://www.agentivex.online/agents/pulse">Meet Pulse</a></p>
+        <p><a href="https://www.agentivex.online/agents/pulse">Meet Pulse</a> | <a href="https://github.com/Agentive-X/Pulse">GitHub repository</a></p>
       </td>
       <td width="50%" valign="top">
         <p align="center"><img src="https://www.agentivex.online/agent-logos/relay.png" alt="Relay logo" width="72"></p>
@@ -97,7 +97,7 @@ Your next hire isn't human. AgentiveX brings specialist AI employees together to
         <p><strong>Automations Agent</strong></p>
         <p>Turns process descriptions into workflows for invoicing, onboarding, data syncs, and team handoffs.</p>
         <p><code>Plain-language workflows</code> <code>Tested before live</code> <code>Runs 24/7</code></p>
-        <p><a href="https://www.agentivex.online/agents/relay">Meet Relay</a></p>
+        <p><a href="https://www.agentivex.online/agents/relay">Meet Relay</a> | <a href="https://github.com/Agentive-X/Relay">GitHub repository</a></p>
       </td>
     </tr>
   </tbody>

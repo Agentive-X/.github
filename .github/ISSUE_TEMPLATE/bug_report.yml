@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a reproducible issue in a public AgentiveX repository that invites reports.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before submitting, confirm that this repository accepts public bug reports.
+        Do not include credentials, customer data, personal information, or confidential details.
+  - type: input
+    id: component
+    attributes:
+      label: Repository or component
+      description: Identify the public repository and affected component.
+      placeholder: repository-name / component
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Describe the observed behavior and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Provide the smallest safe set of steps that reproduces the issue.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Include relevant versions and a non-sensitive environment description.
+    validations:
+      required: false
